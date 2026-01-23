@@ -17,17 +17,17 @@
     "audit": "yarn audit --summary --level critical"
   },
   "dependencies": {
-    "@nuxt/eslint": "1.12.1",
-    "eslint": "^9.0.0",
-    "nuxt": "^4.2.2",
+    "@nuxt/eslint": "1.13.0",
+    "eslint": "^9.39.2",
+    "nuxt": "^4.3.0",
     "vue": "^3.5.25",
     "vue-router": "^4.6.3"
   },
   "devDependencies": {
-    "@types/node": "^25.0.0",
+    "@types/node": "^25.0.10",
     "husky": "^9.1.7",
     "lint-staged": "^16.2.7",
-    "prettier": "^3.7.4"
+    "prettier": "^3.8.1"
   },
   "lint-staged": {
     "*.{js,jsx,ts,tsx,vue}": [
